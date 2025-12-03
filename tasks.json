@@ -1,0 +1,240 @@
+{
+  "2025-11-29": [
+    {
+      "text": "Test Görevi 1",
+      "time_range": "09:00 - 10:00",
+      "completed": false,
+      "priority": "Yüksek",
+      "category": "İş",
+      "created_at": "2025-11-29T15:28:13.167909"
+    },
+    {
+      "text": "Test Görevi 2",
+      "time_range": "14:00 - 15:00",
+      "completed": false,
+      "priority": "Orta",
+      "category": "Kişisel",
+      "created_at": "2025-11-29T15:28:13.168901"
+    },
+    {
+      "text": "Test Görevi 3",
+      "time_range": null,
+      "completed": false,
+      "priority": "Düşük",
+      "category": "Genel",
+      "created_at": "2025-11-29T15:28:13.174909"
+    },
+    {
+      "text": "sad",
+      "time_range": "09:00 - 10:00",
+      "completed": false,
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-11-29T18:23:02.202934"
+    },
+    {
+      "text": "asdad",
+      "time_range": "09:00 - 10:00",
+      "completed": false,
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-11-29T18:26:28.708162"
+    },
+    {
+      "text": "adw",
+      "time_range": "09:00 - 10:00",
+      "completed": false,
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-11-29T18:53:43.260561"
+    },
+    {
+      "text": "efwef",
+      "time_range": "09:00 - 10:00",
+      "completed": false,
+      "priority": "Orta",
+      "category": "Kişisel",
+      "created_at": "2025-11-29T18:57:02.576538"
+    },
+    {
+      "text": "awd",
+      "time_range": null,
+      "completed": false,
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-11-29T18:57:27.403597"
+    },
+    {
+      "text": "as",
+      "time_range": "09:00 - 10:00",
+      "completed": false,
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-11-29T18:58:55.402749"
+    },
+    {
+      "text": "adwd",
+      "time_range": "09:00 - 10:00",
+      "completed": false,
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-11-29T21:10:42.476597"
+    }
+  ],
+  "2025-11-30": [
+    {
+      "text": "SABAH NAMAZI",
+      "time_range": "06:00",
+      "completed": false,
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-11-30T21:51:18.276517"
+    },
+    {
+      "text": "KAHVALTI",
+      "time_range": "06:00",
+      "completed": false,
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-11-30T21:51:18.277515"
+    },
+    {
+      "text": "DİŞ FIRÇALAMA",
+      "time_range": "06:00",
+      "completed": false,
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-11-30T21:51:18.290057"
+    },
+    {
+      "text": "KİTAP OKUMA 5 SAYFA",
+      "time_range": "06:00",
+      "completed": false,
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-11-30T21:51:18.296619"
+    },
+    {
+      "text": "GÖZ EĞZERSİZİ",
+      "time_range": "06:00",
+      "completed": false,
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-11-30T21:51:18.301618"
+    },
+    {
+      "text": "ÖĞLEN NAMAZI",
+      "time_range": "06:00",
+      "completed": false,
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-11-30T21:51:18.307752"
+    },
+    {
+      "text": "2 SAYFA KURANI KERİM",
+      "time_range": "06:00",
+      "completed": false,
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-11-30T21:51:18.312728"
+    },
+    {
+      "text": "İKİNDİ NAMAZI",
+      "time_range": "06:00",
+      "completed": false,
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-11-30T21:51:18.317951"
+    },
+    {
+      "text": "GÖZ EGZERSİZİ",
+      "time_range": "06:00",
+      "completed": false,
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-11-30T21:51:18.323112"
+    },
+    {
+      "text": "AKŞAM NAMAZI",
+      "time_range": "06:00",
+      "completed": false,
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-11-30T21:51:18.328111"
+    },
+    {
+      "text": "3 SAYFA KURANI KERİM",
+      "time_range": "06:00",
+      "completed": false,
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-11-30T21:51:18.333305"
+    },
+    {
+      "text": "10 DK VÜCÜT EGZERSİZİ",
+      "time_range": "06:00",
+      "completed": false,
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-11-30T21:51:18.338513"
+    },
+    {
+      "text": "YATSI NAMAZI",
+      "time_range": "06:00",
+      "completed": false,
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-11-30T21:51:18.343528"
+    },
+    {
+      "text": "5 SAYFA YADA BÖLÜM BİTECEK Bİ ĞÜNDE",
+      "time_range": "06:00",
+      "completed": false,
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-11-30T21:51:18.348527"
+    }
+  ],
+  "2025-12-01": [
+    {
+      "text": "AKŞAM NAMAZI",
+      "time_range": "06:00",
+      "completed": false,
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-12-01T00:41:37.853427"
+    },
+    {
+      "text": "3 SAYFA KURANI KERİM",
+      "time_range": "06:00",
+      "completed": false,
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-12-01T00:41:37.859704"
+    },
+    {
+      "text": "10 DK VÜCÜT EGZERSİZİ",
+      "time_range": "06:00",
+      "completed": false,
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-12-01T00:41:37.866018"
+    },
+    {
+      "text": "YATSI NAMAZI",
+      "time_range": "06:00",
+      "completed": false,
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-12-01T00:41:37.871937"
+    },
+    {
+      "text": "5 SAYFA YADA BÖLÜM BİTECEK Bİ ĞÜNDE",
+      "time_range": "06:00",
+      "completed": false,
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-12-01T00:41:37.878039"
+    }
+  ]
+}

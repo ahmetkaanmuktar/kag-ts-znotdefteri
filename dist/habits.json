@@ -1,0 +1,109 @@
+{
+  "habits": [
+    {
+      "text": "SABAH NAMAZI",
+      "time_range": "06:00",
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-12-01T13:01:46.815973"
+    },
+    {
+      "text": "KAHVALTI",
+      "time_range": "06:00",
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-12-01T13:01:46.823973"
+    },
+    {
+      "text": "DİŞ FIRÇALAMA",
+      "time_range": "06:00",
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-12-01T13:01:46.823973"
+    },
+    {
+      "text": "KİTAP OKUMA 5 SAYFA",
+      "time_range": "06:00",
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-12-01T13:01:46.824973"
+    },
+    {
+      "text": "GÖZ EĞZERSİZİ",
+      "time_range": "06:00",
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-12-01T13:01:46.831973"
+    },
+    {
+      "text": "ÖĞLEN NAMAZI",
+      "time_range": "06:00",
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-12-01T13:01:46.838481"
+    },
+    {
+      "text": "2 SAYFA KURANI KERİM",
+      "time_range": "06:00",
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-12-01T13:01:46.844993"
+    },
+    {
+      "text": "İKİNDİ NAMAZI",
+      "time_range": "06:00",
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-12-01T13:01:46.850501"
+    },
+    {
+      "text": "GÖZ EGZERSİZİ",
+      "time_range": "06:00",
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-12-01T13:01:46.850501"
+    },
+    {
+      "text": "AKŞAM NAMAZI",
+      "time_range": "06:00",
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-12-01T13:01:46.851502"
+    },
+    {
+      "text": "3 SAYFA KURANI KERİM",
+      "time_range": "06:00",
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-12-01T13:01:46.858502"
+    },
+    {
+      "text": "10 DK VÜCÜT EGZERSİZİ",
+      "time_range": "06:00",
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-12-01T13:01:46.863511"
+    },
+    {
+      "text": "YATSI NAMAZI",
+      "time_range": "06:00",
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-12-01T13:01:46.864500"
+    },
+    {
+      "text": "5 SAYFA YADA BÖLÜM BİTECEK Bİ ĞÜNDE",
+      "time_range": "06:00",
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-12-01T13:01:46.864500"
+    },
+    {
+      "text": "GÖZ EGZERSİZİ",
+      "time_range": "06:00",
+      "priority": "Orta",
+      "category": "Genel",
+      "created_at": "2025-12-01T13:01:46.865500"
+    }
+  ]
+}
